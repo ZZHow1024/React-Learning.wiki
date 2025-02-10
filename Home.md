@@ -10,7 +10,7 @@
 
 # 学习路线
 
-![React学习路线](./ReactLearningPath.png)
+![React学习路线](https://github.com/ZZHow1024/React-Learning/blob/fb194ca9d1be086146c30fafb86ee2c7464ffb5e/ReactLearningPath.png)
 
 React学习路线
 
