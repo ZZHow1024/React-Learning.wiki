@@ -12,7 +12,7 @@
 
 [**Day5**](./Day05)
 
-[**Day6-Day9**](./Day06-Day09)
+[**Day6-Day9**](./Day06‐Day09)
 
 [**Day10**](./Day10)
 
